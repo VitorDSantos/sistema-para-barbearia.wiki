@@ -1,1 +1,1 @@
-sistema para uma barbearia, feito para disciplina de daw2 ifsul turma info 4
+Nos últimos anos em santana do livramento o número de barbear shop tem crescido bastante e muitas dessas barbearias não tem seu próprio sistema web,por isso escolhi esse sistema para possivelmente poder oferecer algo desse tipo para alguma dessas barbearias. O meu sistema contará com uma área de agendamento online,onde o cliente poderá marcar um horário para ir até o estabelecimento e desfrutar do serviço que ele sugeriu.
